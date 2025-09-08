@@ -2,3 +2,5 @@ CSS_project/results/reddit_relevance_with_sentiment.csv filter=lfs diff=lfs merg
 CSS_project/results/youtube_with_sentiment.csv filter=lfs diff=lfs merge=lfs -text
 CSS_project/results/youtube_with_sentiment.csv filter=lfs diff=lfs merge=lfs -text
 CSS_project/results/reddit_relevance_with_sentiment.csv filter=lfs diff=lfs merge=lfs -text
+results/youtube_with_sentiment.csv filter=lfs diff=lfs merge=lfs -text
+results/reddit_relevance_with_sentiment.csv filter=lfs diff=lfs merge=lfs -text
