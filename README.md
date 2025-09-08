@@ -49,7 +49,6 @@ The analysis revealed the following key findings:
 * `/data`: Contains the raw datasets collected from Reddit and YouTube.
 * `/results`: Contains the processed datasets with sentiment analysis and the generated plots.
 * `sentiment_analysis_final.ipynb`: The Jupyter notebook containing all the code for the analysis.
-* `Computational_Social_Science.pdf`: The research paper describing the study in detail.
 
 ## How to Run the Project
 
